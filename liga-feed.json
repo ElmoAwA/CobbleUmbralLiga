@@ -3321,86 +3321,6 @@
       "pokedex": 983
     },
     {
-      "name": "Great Tusk",
-      "slug": "great-tusk",
-      "pokedex": 984
-    },
-    {
-      "name": "Scream Tail",
-      "slug": "scream-tail",
-      "pokedex": 985
-    },
-    {
-      "name": "Brute Bonnet",
-      "slug": "brute-bonnet",
-      "pokedex": 986
-    },
-    {
-      "name": "Flutter Mane",
-      "slug": "flutter-mane",
-      "pokedex": 987
-    },
-    {
-      "name": "Slither Wing",
-      "slug": "slither-wing",
-      "pokedex": 988
-    },
-    {
-      "name": "Sandy Shocks",
-      "slug": "sandy-shocks",
-      "pokedex": 989
-    },
-    {
-      "name": "Iron Treads",
-      "slug": "iron-treads",
-      "pokedex": 990
-    },
-    {
-      "name": "Iron Bundle",
-      "slug": "iron-bundle",
-      "pokedex": 991
-    },
-    {
-      "name": "Iron Hands",
-      "slug": "iron-hands",
-      "pokedex": 992
-    },
-    {
-      "name": "Iron Jugulis",
-      "slug": "iron-jugulis",
-      "pokedex": 993
-    },
-    {
-      "name": "Iron Moth",
-      "slug": "iron-moth",
-      "pokedex": 994
-    },
-    {
-      "name": "Iron Thorns",
-      "slug": "iron-thorns",
-      "pokedex": 995
-    },
-    {
-      "name": "Roaring Moon",
-      "slug": "roaring-moon",
-      "pokedex": 1005
-    },
-    {
-      "name": "Iron Valiant",
-      "slug": "iron-valiant",
-      "pokedex": 1006
-    },
-    {
-      "name": "Walking Wake",
-      "slug": "walking-wake",
-      "pokedex": 1009
-    },
-    {
-      "name": "Iron Leaves",
-      "slug": "iron-leaves",
-      "pokedex": 1010
-    },
-    {
       "name": "Dipplin",
       "slug": "dipplin",
       "pokedex": 1011
@@ -3419,26 +3339,6 @@
       "name": "Hydrapple",
       "slug": "hydrapple",
       "pokedex": 1019
-    },
-    {
-      "name": "Gouging Fire",
-      "slug": "gouging-fire",
-      "pokedex": 1020
-    },
-    {
-      "name": "Raging Bolt",
-      "slug": "raging-bolt",
-      "pokedex": 1021
-    },
-    {
-      "name": "Iron Boulder",
-      "slug": "iron-boulder",
-      "pokedex": 1022
-    },
-    {
-      "name": "Iron Crown",
-      "slug": "iron-crown",
-      "pokedex": 1023
     }
   ]
 }

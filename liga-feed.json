@@ -1,7 +1,7 @@
 {
   "temporada": "Liga Umbral · Regulación Diciembre 2026",
   "semana_actual": 1,
-  "ultima_actualizacion": "Nueva regulación: todos los Pokémon permitidos salvo Primigenios, Mega Rayquaza, Necrozma Ultra y Calyrex Jinete. Prisión vacía.",
+  "ultima_actualizacion": "Ticket de Liga: BlackGodEvil baneó a Darmanitan",
   "prision_total": [],
   "prohibicion_total": [
     {
@@ -33,6 +33,14 @@
       "name": "Calyrex (Jinete Espectral)",
       "slug": "calyrex-shadow",
       "pokedex": 898
+    },
+    {
+      "name": "Darmanitan",
+      "slug": "darmanitan-standard"
+    },
+    {
+      "name": "Darmanitan (Galar)",
+      "slug": "darmanitan-galar-standard"
     }
   ],
   "reclutamiento_total": [
@@ -2249,16 +2257,6 @@
       "name": "Krookodile",
       "slug": "krookodile",
       "pokedex": 553
-    },
-    {
-      "name": "Darmanitan",
-      "slug": "darmanitan-standard",
-      "pokedex": 555
-    },
-    {
-      "name": "Darmanitan (Galar)",
-      "slug": "darmanitan-galar-standard",
-      "pokedex": 555
     },
     {
       "name": "Maractus",

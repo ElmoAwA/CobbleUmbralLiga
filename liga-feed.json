@@ -1,7 +1,7 @@
 {
   "temporada": "Liga Umbral · Regulación Diciembre 2026",
   "semana_actual": 1,
-  "ultima_actualizacion": "Ticket de Liga: BlackGodEvil baneó a Darmanitan",
+  "ultima_actualizacion": "Ticket de Liga: DaikonGhost baneó a Absol",
   "prision_total": [],
   "prohibicion_total": [
     {
@@ -41,6 +41,10 @@
     {
       "name": "Darmanitan (Galar)",
       "slug": "darmanitan-galar-standard"
+    },
+    {
+      "name": "Absol",
+      "slug": "absol"
     }
   ],
   "reclutamiento_total": [
@@ -1772,11 +1776,6 @@
       "name": "Chimecho",
       "slug": "chimecho",
       "pokedex": 358
-    },
-    {
-      "name": "Absol",
-      "slug": "absol",
-      "pokedex": 359
     },
     {
       "name": "Glalie",
